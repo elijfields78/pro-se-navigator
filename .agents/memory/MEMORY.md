@@ -1,0 +1,1 @@
+- [Orval inline requestBody collision](orval-inline-body-collision.md) — inline OpenAPI requestBody schemas cause Zod const + TS type name collision; always use $ref to a named component schema instead.
